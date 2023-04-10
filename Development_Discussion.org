@@ -1,3 +1,0 @@
-* 2022-09-01
-Zac: documenting vi, vim and Neovim
-Yufeng: the configuration structure. 
