@@ -1,0 +1,7 @@
+* treesitter error
+"treesitter/highlighter: Error executing lua: ...im/0.6.0/share/nvim/runtime/lua/vim/treesitter/query.lua:161: query: invalid node type at position 5622 ~ pdb~ ⮡ Snippet [VSnip] st" 
+Solution, :TSUpdate
+
+* 
+
+
